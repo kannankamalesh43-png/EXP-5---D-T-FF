@@ -157,8 +157,7 @@ In DVE:
 The waveform should agree with the truth table.
 
 ## Expected Result
-<img width="1911" height="1056" alt="Screenshot 2026-11-03 142136" src="https://github.com/user-attachments/assets/1bb77c8b-5a14-4e68-b046-508a405ff2f5" />
-
+<img width="1357" height="706" alt="Screenshot 2026-12-08 102030" src="https://github.com/user-attachments/assets/2e9d9bad-9d9d-4b06-81fa-d05deb7fa886" />
 
 The D Flip-Flop and T Flip-Flop were realized using Verilog HDL:
 
@@ -168,8 +167,9 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-<img width="1906" height="1078" alt="Screenshot 2026-11-23 095004" src="https://github.com/user-attachments/assets/9d6830f9-e594-4885-89d2-51b85d074f4b" />
-<img width="1917" height="1078" alt="Screenshot 2026-11-23 094927" src="https://github.com/user-attachments/assets/b40a6d40-23de-4d3d-9650-22346dbb6d38" />
+<img width="1240" height="680" alt="Screenshot 2026-12-08 101925" src="https://github.com/user-attachments/assets/4bffef50-5f55-46d6-bbe6-474520ce6e2a" />
+<img width="1243" height="683" alt="Screenshot 2026-12-08 101908" src="https://github.com/user-attachments/assets/b8dc553d-37ea-4bc4-8a7a-ebbc204fd74f" />
+
 
 
 
